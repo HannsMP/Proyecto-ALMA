@@ -501,7 +501,7 @@ export const SEMANA15_JOINT_SLIDES: JointSlide[] = [
       { label: 'StartUp Perú 70/30', value: 'S/ 70 000', note: 'Lote 30 equipos en 3D' },
     ],
     bullets: [
-      'Equipo unido G02: Gabriel Cadenillas, Arthuro Herrada, José Casariego y Hanns Maza.',
+      'Equipo G02: Gabriel Cadenillas, Arthuro Herrada, José Casariego y Hanns Maza.',
       'Resolvemos el abandono post-ACV (> 65 %) con manufactura digital 3D, ESP32 y Edge NLP por S/ 420.',
     ],
     referenceTags: ['UPN Mecatrónica G02', 'ProInnóvate 2026', 'PROCIENCIA'],
